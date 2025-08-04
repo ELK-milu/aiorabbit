@@ -1,5 +1,5 @@
 import aio_pika.abc
-from utils.rabbitmq import RABBIT_MQ_USER, RABBIT_MQ_PASSWORD, RABBIT_MQ_HOST
+from utils.aiorabbit import RABBIT_MQ_USER, RABBIT_MQ_PASSWORD, RABBIT_MQ_HOST
 import asyncio
 import aio_pika
 from aio_pika import IncomingMessage

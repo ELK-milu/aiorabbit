@@ -1,6 +1,6 @@
 from queue import Queue
-from utils.rabbitmq.rabbit_mq_consumer import RabbitMQConsumer
-from utils.rabbitmq.Singleton import SingletonMeta
+from utils.aiorabbit.rabbit_mq_consumer import RabbitMQConsumer
+from utils.aiorabbit.Singleton import SingletonMeta
 
 
 ##############此处为自行定义的消费者类###################

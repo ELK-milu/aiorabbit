@@ -1,4 +1,4 @@
-from utils.rabbitmq.consumer_register_list import RabbitMQConsumerRegister
+from utils.aiorabbit.consumer_register_list import RabbitMQConsumerRegister
 from functools import wraps
 
 def RabbitListener(consumer_name: str, queue_name: str, auto_delete: bool = True, durable: bool = False,no_ack :bool = True):

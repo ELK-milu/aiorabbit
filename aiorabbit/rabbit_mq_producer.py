@@ -1,9 +1,9 @@
 import asyncio
 
-from utils.rabbitmq import RABBIT_MQ_USER, RABBIT_MQ_PASSWORD, RABBIT_MQ_HOST
+from utils.aiorabbit import RABBIT_MQ_USER, RABBIT_MQ_PASSWORD, RABBIT_MQ_HOST
 import aio_pika
 import aio_pika.abc
-from utils.rabbitmq.Singleton import SingletonMeta
+from utils.aiorabbit.Singleton import SingletonMeta
 
 from functools import wraps
 
